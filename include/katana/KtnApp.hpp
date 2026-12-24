@@ -11,9 +11,14 @@ class KtnApp {
     KtnApp();
     virtual ~KtnApp();
 
+    virtual bool init();
+    void         run();
+
+  protected:
+    virtual void shutdown();
+
   private:
     struct Impl;
-
     std::unique_ptr<Impl> m_pImpl;
 };
 
