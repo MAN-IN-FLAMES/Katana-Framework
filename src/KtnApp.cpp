@@ -3,7 +3,7 @@
 
 #include <katana/KtnApp.hpp>
 
-using namespace katana;
+using namespace Katana;
 
 KtnApp::KtnApp() {}
 
