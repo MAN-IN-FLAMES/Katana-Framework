@@ -1,0 +1,60 @@
+Standard: c++20
+
+UseTab: Never
+IndentWidth: 4
+ContinuationIndentWidth: 4
+ConstructorInitializerIndentWidth: 4
+AccessModifierOffset: -2
+NamespaceIndentation: None
+IndentPPDirectives: BeforeHash
+
+ColumnLimit: 140
+MaxEmptyLinesToKeep: 1
+
+InsertBraces: false
+BreakBeforeBraces: Attach
+
+ReflowComments: Always
+AlwaysBreakTemplateDeclarations: Yes
+AlignAfterOpenBracket: Align
+AlignOperands: AlignAfterOperator
+
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortLambdasOnASingleLine: Empty
+AllowShortEnumsOnASingleLine: false
+AllowShortCompoundRequirementOnASingleLine: false
+
+AlignConsecutiveAssignments:
+  Enabled: true
+  AlignFunctionDeclarations: true
+AlignConsecutiveMacros: Consecutive
+AlignConsecutiveBitFields: Consecutive
+AlignConsecutiveDeclarations:
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+AlignConsecutiveShortCaseStatements:
+  Enabled: true
+AlignArrayOfStructures: Left
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 1
+AlignEscapedNewlines: Right
+
+BreakConstructorInitializers: BeforeComma
+PackConstructorInitializers: Never
+
+DerivePointerAlignment: false
+PointerAlignment: Left
+QualifierAlignment: Right
+
+SortIncludes:
+  Enabled: true
+
+SpaceAfterCStyleCast: true
+
+FixNamespaceComments: false

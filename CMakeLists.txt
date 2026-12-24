@@ -15,6 +15,9 @@ add_library(katana::katana ALIAS katana_lib)
 
 target_include_directories(katana_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 
+file(GLOB KTN_SRC CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp)
+target_sources(katana_lib PRIVATE ${KTN_SRC})
+
 include(${CMAKE_SOURCE_DIR}/cmake/CPM.cmake)
 
 set(SDL_SHARED ON CACHE BOOL "" FORCE)
