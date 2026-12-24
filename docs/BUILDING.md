@@ -1,4 +1,4 @@
-# Building Katana Framework
+# Building Katana
 
 Minimum requirements:
 - C++23 compiler

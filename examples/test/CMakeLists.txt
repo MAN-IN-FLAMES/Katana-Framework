@@ -1,0 +1,1 @@
+add_executable(katana_test)

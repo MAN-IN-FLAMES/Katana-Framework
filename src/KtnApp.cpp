@@ -3,8 +3,15 @@
 
 #include <katana/KtnApp.hpp>
 
+#include <SDL3/SDL.h>
+
 using namespace Katana;
 
-KtnApp::KtnApp() {}
+struct KtnApp::Impl {
+    // nothing so far
+};
+
+KtnApp::KtnApp()
+    : m_pImpl(std::make_unique<Impl>()) {}
 
 KtnApp::~KtnApp() {}
